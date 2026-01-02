@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+    --font-sans: 'Be Vietnam Pro', sans-serif;
+    --font-display: 'Be Vietnam Pro', sans-serif;
+    --font-body: 'Be Vietnam Pro', sans-serif;
+}
+
+:root {
+    font-family: 'Be Vietnam Pro', sans-serif;
+}
+
+body {
+    font-family: 'Be Vietnam Pro', sans-serif;
+}
